@@ -258,4 +258,4 @@ if __name__ == '__main__':
     print("📱 For remote access: Use your local IP address")
     print("\n" + "=" * 60 + "\n")
     
-    app.run(host='0.0.0.0', port=5000, debug=True)
+    app.run()
